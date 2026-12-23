@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Client payment check</title>
+<meta name="claude:search" content="A look-up tool that estimates how many days US public companies take to pay their suppliers, from official yearly reports. A person searches by company name or stock ticker and sees the estimate, where it falls among all companies, how it changed over the years and how similar companies compare. White page with a large red number and simple charts. Also known as a days payable outstanding or supplier payment time checker.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#eef0f4);--soft:light-dark(#575d69,#a9b0bd);--line:light-dark(#d9dce2,#333a46);--bar:light-dark(#c3cad6,#465063);--red:light-dark(#c1121f,#ff6b70);--blue:light-dark(#0b4f8a,#7cbcf2);--field:light-dark(#0b4f8a,#0a2c4c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Literata,Georgia,serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.in{max-width:1080px;margin:auto}
+header{background:var(--field);color:#fff}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0 0 10px;font-weight:600}
+h2{font-size:24px;line-height:1.2;margin:0 0 12px;font-weight:600}
+p{margin:0 0 12px;max-width:66ch}
+header p{margin-bottom:20px}
+label{display:block;font-weight:600;margin-bottom:6px}
+.find{position:relative;max-width:640px}
+input{width:100%;height:54px;font:inherit;font-size:18px;padding:0 16px;border:2px solid #fff;border-radius:4px;background:#fff;color:#10131a}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #ffb3b7;outline-offset:2px}
+main button:focus-visible,main a:focus-visible{outline-color:var(--blue)}
+#list{position:absolute;z-index:2;inset-inline:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;box-shadow:0 8px 24px #0004;max-height:340px;overflow:auto}
+#list li{padding:9px 12px;min-height:44px;cursor:pointer;border-radius:3px}
+#list li[aria-selected=true],#list li:hover{background:var(--blue);color:var(--bg)}
+#list li.none{cursor:default;background:none;color:var(--soft)}
+#list small{opacity:.8;font-size:14px}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:end}
+#name{font-size:clamp(24px,3.4vw,32px);margin:0}
+#num{font-size:clamp(88px,15vw,148px);line-height:1;font-weight:600;color:var(--red);font-variant-numeric:lining-nums}
+.big{font-size:28px;line-height:1.2;font-weight:600;margin-top:20px}#num:empty{display:none}
+.meta,.note{color:var(--soft);font-size:15px}
+figure{margin:0}figcaption{font-weight:600;margin-bottom:6px}
+svg{display:block;width:100%;overflow:visible}svg text{font:14px Literata,Georgia,serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,64px)}
+.rule{border-top:1px solid var(--line)}
+#peers{list-style:none;margin:0;padding:0}
+#peers button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;width:100%;min-height:48px;padding:6px 0;border:0;background:none;color:inherit;font:inherit;font-size:16px;text-align:start;cursor:pointer}
+#peers button:hover span:first-child{text-decoration:underline}
+#peers i{grid-column:1/-1;height:8px;background:var(--bar);min-width:2px}
+#peers .me{color:var(--red);font-weight:600}#peers .me i{background:var(--red)}
+a{color:var(--blue)}ul.plain{padding-inline-start:20px;margin:0;max-width:66ch}ul.plain li{margin-bottom:8px}
+[hidden]{display:none!important}
+@media(max-width:700px){.top,.two{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header class="band"><div class="in">
+<h1>Client payment check</h1>
+<p>See roughly how long a US public company takes to pay its suppliers before you agree to work for it.</p>
+<div class="find"><label for="q">Company name or stock ticker</label>
+<input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Try Walmart or KO">
+<ul id="list" role="listbox" aria-label="Matching companies" hidden></ul></div>
+</div></header>
+<main>
+<p id="wait" class="band" role="status">Loading company figures…</p>
+<div id="result" hidden>
+<section class="band"><div class="in top">
+<div aria-live="polite"><h2 id="name"></h2><div class="meta" id="ind"></div>
+<div id="num"></div><p id="say"></p><p class="note" id="warn"></p></div>
+<figure><figcaption id="hcap"></figcaption><svg id="hist" role="img"></svg></figure>
+</div></section>
+<section class="band"><div class="in two">
+<figure><h2 id="thead"></h2><svg id="trend" role="img"></svg><p class="note" id="src" style="margin-top:14px"></p></figure>
+<div><h2 id="phead"></h2><ul id="peers"></ul></div>
+</div></section></div>
+<section class="band rule"><div class="in two">
+<div><h2>What the number means</h2>
+<p>It compares what a company owed suppliers at the end of its year with what it spent on the goods or services it sold that year:</p>
+<p><strong>money owed ÷ yearly cost × days in the year</strong></p>
+<p>The figures come from yearly reports that public companies file with the SEC, the US regulator for public companies.</p>
+<p class="note" id="when"></p></div>
+<div><h2>What it can’t tell you</h2>
+<ul class="plain"><li>It doesn’t show that a company pays late. It may have agreed long payment terms.</li>
+<li>It is one average across all suppliers. A small supplier may be treated differently.</li>
+<li>Money owed for large one-off purchases, such as buildings, pushes the number up.</li>
+<li>It works best for companies that sell goods, and less well for service companies.</li>
+<li>Private companies aren’t here, nor are public ones that don’t report these figures separately, such as banks.</li></ul></div>
+</div></section></main>
+<script>{
+const $=i=>document.getElementById(i),START='NKE',CAP=180,STEP=10;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const SMALL={INC:'Inc',CO:'Co',THE:'The',AND:'and',OF:'of',LTD:'Ltd',FOR:'for',NEW:'New',ELI:'Eli',GAP:'Gap'};
+// Many names are filed in capitals; soften them but leave short initials alone.
+const tidy=n=>n.replace(/\b[A-Z0-9&'’]+\b/g,w=>SMALL[w]||(w.length<4||/[\d&]/.test(w)?w:w[0]+w.slice(1).toLowerCase()));
+const plain=s=>s.toLowerCase().replace(/['’.]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const M='January February March April May June July August September October November December'.split(' ');
+const day=s=>{const[y,m,d]=s.split('-');return`${M[m-1]} ${+d}, ${y}`};
+const money=v=>v>=1e9?`$${(v/1e9).toFixed(1)} billion`:v>=1e6?`$${(v/1e6).toFixed(1)} million`:`$${Math.round(v).toLocaleString('en-US')}`;
+const days=n=>`${n.toLocaleString('en-US')} day${n===1?'':'s'}`;
+let all=[],typical=[],mid=0,cur=null,hits=[],at=-1;
+const last=c=>Math.round(c.y[c.y.length-1][1]);
+const median=a=>{const s=[...a].sort((x,y)=>x-y),h=s.length>>1;return s.length%2?s[h]:(s[h-1]+s[h])/2};
+
+function search(text){
+  const q=plain(text);if(!q)return[];
+  const score=c=>c.t.some(t=>t.toLowerCase()===text.trim().toLowerCase())?0:c.p===q||c.p.startsWith(q+' ')?1:c.p.startsWith(q)?2:(' '+c.p).includes(' '+q)?3:9;
+  return all.map(c=>[score(c),c]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||b[1].k-a[1].k).slice(0,8).map(x=>x[1]);
+}
+function closeList(){$('list').hidden=true;$('q').setAttribute('aria-expanded','false');$('q').removeAttribute('aria-activedescendant');at=-1}
+function showList(){
+  if(!$('q').value.trim())return closeList();
+  hits=search($('q').value);at=hits.length?0:-1;
+  $('list').innerHTML=hits.map((c,i)=>`<li id="o${i}" role="option" data-i="${i}" aria-selected="${i===at}">${esc(c.n)} <small>${esc(c.t.slice(0,2).join(', '))}</small></li>`).join('')
+    ||'<li class="none">No match. It may be private, foreign or listed under another name.</li>';
+  $('list').hidden=false;$('q').setAttribute('aria-expanded','true');mark();
+}
+function mark(){
+  hits.forEach((_,i)=>$('o'+i).setAttribute('aria-selected',i===at));
+  if(at>=0){$('q').setAttribute('aria-activedescendant','o'+at);$('o'+at).scrollIntoView({block:'nearest'})}else $('q').removeAttribute('aria-activedescendant');
+}
+const key=c=>(c.t[0]||'company-'+c.c).replace(/[^A-Za-z0-9-]/g,'-');
+function pick(c){$('q').value='';closeList();$('q').blur();history.replaceState(null,'','#'+key(c));show(c);scrollTo({top:0})}
+
+function show(c){
+  cur=c;const d=last(c),end=c.y[c.y.length-1][0],odd=d>365;
+  $('name').textContent=c.n;
+  $('ind').textContent=[c.t.slice(0,2).join(', '),c.i].filter(Boolean).join(' · ');
+  $('num').textContent=odd?'':d.toLocaleString('en-US');
+  const less=typical.filter(x=>x<d).length/typical.length,pc=Math.round(less*100);
+  $('say').textContent=odd?'No reliable estimate':`${d===1?'day':'days'} to pay suppliers, on average, in the year ending ${day(end)}. That is longer than ${pc}% of the companies here.`;$('say').className=odd?'big':'';
+  $('warn').textContent=odd?'The formula gives more than a year, which usually means it doesn’t suit this kind of company.':'';
+  $('hcap').textContent=`${typical.length.toLocaleString('en-US')} companies with a usable estimate, by days to pay`;
+  const old=c.y.find(r=>{const g=(Date.parse(end)-Date.parse(r[0]))/864e5;return g>=1050&&g<=1140}),ch=old&&!odd&&old[1]<=365?d-Math.round(old[1]):null;
+  $('thead').textContent=ch===null?'Year by year':Math.abs(ch)<5?'About the same as three years earlier':`${days(Math.abs(ch))} ${ch>0?'longer':'shorter'} than three years earlier`;
+  $('src').innerHTML=`Owed suppliers ${money(c.o)}; yearly cost ${money(c.k)}. <a href="https://www.sec.gov/Archives/edgar/data/${+c.c}/${esc(c.a.replace(/-/g,''))}/${esc(c.a)}-index.htm">See the official report</a>`;
+  // Similar companies: the largest in the same industry, sorted slowest first.
+  const same=all.filter(x=>x!==c&&c.i&&x.i===c.i&&last(x)<=365).sort((a,b)=>b.k-a.k),rows=[...(odd?[]:[c]),...same.slice(0,6)].sort((a,b)=>last(b)-last(a)),top=Math.max(...rows.map(last),1);
+  $('phead').textContent=same.length?'Largest companies in the same industry':'No similar companies to compare';
+  $('trend').style.display=odd?'none':'';if(odd)$('thead').textContent='The reported figures';
+  $('peers').innerHTML=same.length?rows.map(x=>`<li><button type="button" data-c="${+x.c}" class="${x===c?'me':''}"><span>${esc(x.n)}</span><span>${days(last(x))}</span><i style="width:${last(x)/top*100}%"></i></button></li>`).join(''):'';
+  draw();
+}
+function draw(){
+  if(!cur)return;
+  { const s=$('hist'),W=s.clientWidth,H=250,b=34,t=46,n=CAP/STEP+1,bins=Array(n).fill(0),slot=v=>Math.min(n-1,Math.floor(v/STEP));
+    typical.forEach(v=>bins[slot(v)]++);
+    const max=Math.max(...bins),w=W/n,d=last(cur),my=slot(d),x=i=>i*w,h=v=>v/max*(H-b-t);
+    let o=bins.map((v,i)=>`<rect x="${x(i)+1}" y="${H-b-h(v)}" width="${w-2}" height="${h(v)}" fill="var(--${i===my&&d<=365?'red':'bar'})"/>`).join('');
+    for(let v=0;v<=CAP;v+=60)o+=`<text x="${x(v/STEP)+(v===CAP?w:0)}" y="${H-10}" text-anchor="${v===0?'start':v===CAP?'end':'middle'}">${v===CAP?CAP+'+ days':v}</text>`;
+    const mx=Math.min(mid,CAP)/STEP*w;
+    o+=`<line x1="${mx}" x2="${mx}" y1="22" y2="${H-b}" stroke="var(--blue)" stroke-width="2"/><text x="${mx+6}" y="16" style="fill:var(--blue)">Middle: ${days(Math.round(mid))}</text>`;
+    if(d<=365){const cx=x(my)+w/2,y=H-b-h(bins[my])-8,a=cx<50?'start':cx>W-60?'end':'middle';if(Math.abs(cx-mx)>48)o+=`<text x="${a==='start'?x(my):a==='end'?W:cx}" y="${y}" text-anchor="${a}" style="fill:var(--red);font-weight:600">${days(d)}</text>`}
+    s.setAttribute('height',H);s.setAttribute('aria-label',(d>365?'Chart: ':`Chart: ${cur.n} takes about ${d} days; `)+`the middle company takes ${Math.round(mid)}.`);s.innerHTML=o }
+  { const s=$('trend'),W=s.clientWidth,H=230,y=cur.y,max=Math.max(...y.map(r=>r[1]),1),t0=Date.parse(y[0][0]),t1=Date.parse(y[y.length-1][0]),
+    px=r=>t1===t0?W/2:20+(Date.parse(r[0])-t0)/(t1-t0)*(W-40),py=r=>H-36-r[1]/max*(H-76);
+    s.setAttribute('height',H);s.setAttribute('aria-label','Days to pay by year: '+y.map(r=>`${r[0].slice(0,4)}, ${Math.round(r[1])}`).join('; '));
+    s.innerHTML=`<line x1="0" x2="${W}" y1="${H-36}" y2="${H-36}" stroke="var(--line)"/><polyline points="${y.map(r=>px(r)+','+py(r)).join(' ')}" fill="none" stroke="var(--red)" stroke-width="3"/>`
+      +y.map((r,i)=>`<circle cx="${px(r)}" cy="${py(r)}" r="5" fill="var(--red)"/><text x="${px(r)}" y="${py(r)+(y[i-1]?.[1]>r[1]&&y[i+1]?.[1]>r[1]?22:-12)}" text-anchor="middle"${i===y.length-1?' style="font-weight:600"':''}>${Math.round(r[1])}</text><text x="${px(r)}" y="${H-12}" text-anchor="middle" style="fill:var(--soft)">${W<380?'’'+r[0].slice(2,4):r[0].slice(0,4)}</text>`).join('') }
+}
+const fromHash=()=>{const h=location.hash.slice(1).toLowerCase();return all.find(c=>key(c).toLowerCase()===h)||all.find(c=>c.t.some(t=>t.toLowerCase()===h))};
+
+$('q').addEventListener('input',showList);$('q').addEventListener('focus',showList);
+$('q').addEventListener('keydown',e=>{
+  if(e.key==='Escape')return closeList();
+  if($('list').hidden||!hits.length)return;
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();at=(at+(e.key==='ArrowDown'?1:-1)+hits.length)%hits.length;mark()}
+  if(e.key==='Enter'){e.preventDefault();pick(hits[Math.max(at,0)])}
+});
+$('list').addEventListener('pointerdown',e=>e.preventDefault());
+$('list').addEventListener('click',e=>{const li=e.target.closest('[data-i]');if(li)pick(hits[li.dataset.i])});
+$('q').addEventListener('blur',closeList);
+$('peers').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pick(all.find(c=>c.c===+b.dataset.c))});
+addEventListener('hashchange',()=>{const c=fromHash();if(c)show(c)});
+
+(async()=>{
+  try{
+    const r=await fetch('companies.json');if(!r.ok)throw new Error(r.status);
+    all=await r.json();
+  }catch(e){$('wait').textContent='The company figures didn’t load. Reload the page to try again.';return}
+  all.forEach(c=>{c.n=tidy(c.n);c.p=plain(c.n)});
+  typical=all.map(last).filter(d=>d<=365);mid=median(typical);
+  $('when').textContent=`Figures for ${all.length.toLocaleString('en-US')} companies, collected ${day(all[0].d)}. They don’t update by themselves.`;
+  $('wait').hidden=true;$('result').hidden=false;
+  show(fromHash()||all.find(c=>c.t.includes(START))||all[0]);
+  const ro=new ResizeObserver(draw);ro.observe($('hist'));ro.observe($('trend'));
+})();
+}</script></body></html>

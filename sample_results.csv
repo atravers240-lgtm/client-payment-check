@@ -1,0 +1,113 @@
+company,year_end,days_to_pay,owed_to_suppliers,cost_of_goods,labels_used,filing
+PFIZER INC,2008-12-31,79.0,1751000000,8112000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000119312511048877/0001193125-11-048877-index.htm
+PFIZER INC,2009-12-31,188.6,4370000000,8459000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000119312512085703/0001193125-12-085703-index.htm
+PFIZER INC,2010-12-31,98.6,3994000000,14788000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800313000006/0000078003-13-000006-index.htm
+PFIZER INC,2011-12-31,107.4,3678000000,12500000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800314000018/0000078003-14-000018-index.htm
+PFIZER INC,2012-12-31,108.9,2921000000,9821000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800314000018/0000078003-14-000018-index.htm
+PFIZER INC,2013-12-31,123.1,3234000000,9586000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800314000018/0000078003-14-000018-index.htm
+PFIZER INC,2016-12-31,134.7,4536000000,12322000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800319000015/0000078003-19-000015-index.htm
+PFIZER INC,2017-12-31,151.4,4656000000,11228000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800320000014/0000078003-20-000014-index.htm
+PFIZER INC,2018-12-31,189.8,4674000000,8987000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800321000038/0000078003-21-000038-index.htm
+PFIZER INC,2019-12-31,176.2,3887000000,8054000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800322000027/0000078003-22-000027-index.htm
+PFIZER INC,2020-12-31,184.8,4283000000,8484000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800323000024/0000078003-23-000024-index.htm
+PFIZER INC,2021-12-31,66.1,5578000000,30821000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800324000039/0000078003-24-000039-index.htm
+PFIZER INC,2022-12-31,72.4,6809000000,34344000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/0000078003-25-000054-index.htm
+PFIZER INC,2023-12-31,98.1,6710000000,24954000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/0000078003-26-000026-index.htm
+PFIZER INC,2024-12-31,115.5,5633000000,17851000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/0000078003-26-000026-index.htm
+PFIZER INC,2025-12-31,119.0,5240000000,16067000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/0000078003-26-000026-index.htm
+WALMART INC.,2009-01-31,34.7,28849000000,303941000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000119312511083157/0001193125-11-083157-index.htm
+WALMART INC.,2010-01-31,36.5,30451000000,304106000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000119312512134679/0001193125-12-134679-index.htm
+WALMART INC.,2011-01-31,39.0,33676000000,314946000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416913000011/0000104169-13-000011-index.htm
+WALMART INC.,2012-01-31,39.9,36608000000,334993000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416914000019/0000104169-14-000019-index.htm
+WALMART INC.,2013-01-31,39.6,38080000000,352297000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416915000011/0000104169-15-000011-index.htm
+WALMART INC.,2014-01-31,38.1,37415000000,358069000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416916000079/0000104169-16-000079-index.htm
+WALMART INC.,2015-01-31,38.4,38410000000,365086000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416917000021/0000104169-17-000021-index.htm
+WALMART INC.,2016-01-31,38.9,38487000000,360984000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416918000028/0000104169-18-000028-index.htm
+WALMART INC.,2017-01-31,42.0,41433000000,361256000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416919000016/0000104169-19-000016-index.htm
+WALMART INC.,2018-01-31,45.1,46092000000,373396000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416920000011/0000104169-20-000011-index.htm
+WALMART INC.,2019-01-31,44.6,47060000000,385301000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416921000033/0000104169-21-000033-index.htm
+WALMART INC.,2020-01-31,43.4,46973000000,394605000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416922000012/0000104169-22-000012-index.htm
+WALMART INC.,2021-01-31,42.8,49141000000,420315000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416923000020/0000104169-23-000020-index.htm
+WALMART INC.,2022-01-31,47.0,55261000000,429000000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/0000104169-24-000056-index.htm
+WALMART INC.,2023-01-31,42.3,53742000000,463721000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/0000104169-25-000021-index.htm
+WALMART INC.,2024-01-31,42.3,56812000000,490142000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm
+WALMART INC.,2025-01-31,42.0,58666000000,511753000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm
+WALMART INC.,2026-01-31,43.0,63061000000,535395000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm
+TARGET CORPORATION,2009-01-31,52.2,6337000000,44157000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000104746911002032/0001047469-11-002032-index.htm
+TARGET CORPORATION,2010-01-30,53.8,6511000000,44062000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000104746912002714/0001047469-12-002714-index.htm
+TARGET CORPORATION,2011-01-29,52.7,6625000000,45725000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000104746913003100/0001047469-13-003100-index.htm
+TARGET CORPORATION,2012-01-28,52.2,6857000000,47860000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741914000014/0000027419-14-000014-index.htm
+TARGET CORPORATION,2013-02-02,51.8,7056000000,50568000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741915000012/0000027419-15-000012-index.htm
+TARGET CORPORATION,2014-02-01,53.4,7335000000,50039000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741916000043/0000027419-16-000043-index.htm
+TARGET CORPORATION,2015-01-31,55.1,7759000000,51278000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741917000008/0000027419-17-000008-index.htm
+TARGET CORPORATION,2016-01-30,51.7,7418000000,52241000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741918000010/0000027419-18-000010-index.htm
+TARGET CORPORATION,2017-01-28,53.7,7252000000,49145000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741919000006/0000027419-19-000006-index.htm
+TARGET CORPORATION,2018-02-03,63.0,8677000000,51125000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741920000008/0000027419-20-000008-index.htm
+TARGET CORPORATION,2019-02-02,66.7,9761000000,53299000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741921000010/0000027419-21-000010-index.htm
+TARGET CORPORATION,2020-02-01,65.8,9920000000,54864000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741922000007/0000027419-22-000007-index.htm
+TARGET CORPORATION,2021-01-30,70.7,12859000000,66177000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741923000015/0000027419-23-000015-index.htm
+TARGET CORPORATION,2022-01-29,75.2,15478000000,74963000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741924000032/0000027419-24-000032-index.htm
+TARGET CORPORATION,2023-01-28,59.6,13487000000,82306000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741925000018/0000027419-25-000018-index.htm
+TARGET CORPORATION,2024-02-03,57.7,12098000000,77828000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm
+TARGET CORPORATION,2025-02-01,62.1,13053000000,76502000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm
+TARGET CORPORATION,2026-01-31,60.8,12622000000,75511000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm
+COSTCO WHOLESALE CORP /NEW,2016-08-28,26.9,7612000000,102901000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/909832/000090983218000013/0000909832-18-000013-index.htm
+COSTCO WHOLESALE CORP /NEW,2017-09-03,31.9,9608000000,111882000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/909832/000090983219000019/0000909832-19-000019-index.htm
+COSTCO WHOLESALE CORP /NEW,2018-09-02,33.2,11237000000,123152000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/909832/000090983220000017/0000909832-20-000017-index.htm
+COSTCO WHOLESALE CORP /NEW,2019-09-01,32.0,11679000000,132886000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/909832/000090983221000014/0000909832-21-000014-index.htm
+COSTCO WHOLESALE CORP /NEW,2020-08-30,35.6,14172000000,144939000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/909832/000090983222000021/0000909832-22-000021-index.htm
+COSTCO WHOLESALE CORP /NEW,2021-08-29,34.7,16278000000,170684000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/0000909832-23-000042-index.htm
+COSTCO WHOLESALE CORP /NEW,2022-08-28,32.6,17848000000,199382000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/0000909832-24-000049-index.htm
+COSTCO WHOLESALE CORP /NEW,2023-09-03,30.5,17483000000,212586000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.htm
+COSTCO WHOLESALE CORP /NEW,2024-09-01,31.8,19421000000,222358000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm
+COSTCO WHOLESALE CORP /NEW,2025-08-31,30.0,19783000000,239886000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm
+COSTCO WHOLESALE CORP /NEW,2026-08-30,31.1,22591000000,264279000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm
+"HOME DEPOT, INC.",2009-02-01,37.1,4822000000,47298000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000119312511076501/0001193125-11-076501-index.htm
+"HOME DEPOT, INC.",2010-01-31,40.4,4863000000,43764000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495012000003/0000354950-12-000003-index.htm
+"HOME DEPOT, INC.",2011-01-30,38.4,4717000000,44693000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495013000008/0000354950-13-000008-index.htm
+"HOME DEPOT, INC.",2012-01-29,38.3,4856000000,46133000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495014000008/0000354950-14-000008-index.htm
+"HOME DEPOT, INC.",2013-02-03,40.8,5376000000,48912000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495015000008/0000354950-15-000008-index.htm
+"HOME DEPOT, INC.",2014-02-02,40.7,5797000000,51897000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495016000060/0000354950-16-000060-index.htm
+"HOME DEPOT, INC.",2015-02-01,38.6,5807000000,54787000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495017000005/0000354950-17-000005-index.htm
+"HOME DEPOT, INC.",2016-01-31,41.0,6565000000,58254000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495018000019/0000354950-18-000019-index.htm
+"HOME DEPOT, INC.",2017-01-29,40.9,7000000000,62282000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495019000010/0000354950-19-000010-index.htm
+"HOME DEPOT, INC.",2018-01-28,39.6,7244000000,66548000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495020000015/0000354950-20-000015-index.htm
+"HOME DEPOT, INC.",2019-02-03,40.5,7755000000,71043000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495021000089/0000354950-21-000089-index.htm
+"HOME DEPOT, INC.",2020-02-02,39.0,7787000000,72653000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495022000070/0000354950-22-000070-index.htm
+"HOME DEPOT, INC.",2021-01-31,48.4,11606000000,87257000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495023000059/0000354950-23-000059-index.htm
+"HOME DEPOT, INC.",2022-01-30,48.8,13462000000,100325000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495024000062/0000354950-24-000062-index.htm
+"HOME DEPOT, INC.",2023-01-29,39.8,11443000000,104625000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000035495025000085/0000354950-25-000085-index.htm
+"HOME DEPOT, INC.",2024-01-28,35.9,10037000000,101709000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/0001628280-26-019436-index.htm
+"HOME DEPOT, INC.",2025-02-02,41.7,11938000000,106206000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/0001628280-26-019436-index.htm
+"HOME DEPOT, INC.",2026-02-01,38.1,11491000000,109818000000,AccountsPayableCurrent / CostOfRevenue,https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/0001628280-26-019436-index.htm
+MICROSOFT CORPORATION,2016-06-30,77.0,6898000000,32780000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/789019/000156459018019062/0001564590-18-019062-index.htm
+MICROSOFT CORPORATION,2017-06-30,78.7,7390000000,34261000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/789019/000156459019027952/0001564590-19-027952-index.htm
+MICROSOFT CORPORATION,2018-06-30,82.0,8617000000,38353000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/789019/000156459020034944/0001564590-20-034944-index.htm
+MICROSOFT CORPORATION,2019-06-30,79.8,9382000000,42910000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/0001564590-21-039151-index.htm
+MICROSOFT CORPORATION,2020-06-30,99.5,12530000000,46078000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/0001564590-22-026876-index.htm
+MICROSOFT CORPORATION,2021-06-30,106.0,15163000000,52232000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/0000950170-23-035122-index.htm
+MICROSOFT CORPORATION,2022-06-30,110.7,19000000000,62650000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/0000950170-24-087843-index.htm
+MICROSOFT CORPORATION,2023-06-30,100.3,18095000000,65863000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/0000950170-25-100235-index.htm
+MICROSOFT CORPORATION,2024-06-30,108.6,21996000000,74114000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm
+MICROSOFT CORPORATION,2025-06-30,115.2,27724000000,87831000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm
+MICROSOFT CORPORATION,2026-06-30,145.5,42416000000,106374000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm
+"NIKE, Inc.",2017-05-31,39.3,2048000000,19038000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/320187/000032018719000051/0000320187-19-000051-index.htm
+"NIKE, Inc.",2018-05-31,40.7,2279000000,20441000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/320187/000032018720000047/0000320187-20-000047-index.htm
+"NIKE, Inc.",2019-05-31,44.1,2612000000,21643000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/320187/000032018721000028/0000320187-21-000028-index.htm
+"NIKE, Inc.",2020-05-31,38.9,2248000000,21162000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/320187/000032018722000038/0000320187-22-000038-index.htm
+"NIKE, Inc.",2021-05-31,42.1,2836000000,24576000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/320187/000032018723000039/0000320187-23-000039-index.htm
+"NIKE, Inc.",2022-05-31,48.6,3358000000,25231000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/0000320187-24-000044-index.htm
+"NIKE, Inc.",2023-05-31,36.1,2862000000,28925000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/0000320187-25-000047-index.htm
+"NIKE, Inc.",2024-05-31,36.6,2851000000,28475000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/0000320187-26-000088-index.htm
+"NIKE, Inc.",2025-05-31,47.9,3479000000,26519000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/0000320187-26-000088-index.htm
+"NIKE, Inc.",2026-05-31,49.6,3600000000,26487000000,AccountsPayableCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/0000320187-26-000088-index.htm
+COCA COLA CO,2016-12-31,59.6,2682000000,16465000000,AccountsPayableTradeCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/21344/000002134419000014/0000021344-19-000014-index.htm
+COCA COLA CO,2017-12-31,60.9,2288000000,13721000000,AccountsPayableTradeCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/21344/000002134420000006/0000021344-20-000006-index.htm
+COCA COLA CO,2018-12-31,75.9,2719000000,13067000000,AccountsPayableTradeCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/21344/000002134421000008/0000021344-21-000008-index.htm
+COCA COLA CO,2019-12-31,95.0,3804000000,14619000000,AccountsPayableTradeCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/21344/000002134422000009/0000021344-22-000009-index.htm
+COCA COLA CO,2020-12-31,95.8,3517000000,13433000000,AccountsPayableTradeCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/21344/000002134423000011/0000021344-23-000011-index.htm
+COCA COLA CO,2021-12-31,109.4,4602000000,15357000000,AccountsPayableTradeCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/21344/000002134424000009/0000021344-24-000009-index.htm
+COCA COLA CO,2022-12-31,107.6,5307000000,18000000000,AccountsPayableTradeCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/0000021344-25-000011-index.htm
+COCA COLA CO,2023-12-31,110.2,5590000000,18520000000,AccountsPayableTradeCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.htm
+COCA COLA CO,2024-12-31,109.2,5468000000,18324000000,AccountsPayableTradeCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.htm
+COCA COLA CO,2025-12-31,112.1,5649000000,18397000000,AccountsPayableTradeCurrent / CostOfGoodsAndServicesSold,https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.htm

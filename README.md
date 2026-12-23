@@ -3,6 +3,8 @@
 Look up roughly how long a US public company takes to pay its suppliers, before
 you agree to work for it.
 
+**[Open the live page](https://atravers240-lgtm.github.io/client-payment-check/)**
+
 ![The look-up page showing Nike at about 50 days](screenshot.png)
 
 ## Why
